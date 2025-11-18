@@ -77,14 +77,14 @@ pip install pattern3
 
 1. Git Clone this repository to your system
 ```
-git clone https://github.com/yashverma9/AI-Blockchain-Electronic-Health-Records-Management-System
+git clone https://github.com/perfectdev10/AI-Blockchain-Electronic-Health-Records-Management
 ```
 
 2. Start Docker Desktop on your system
 
 3. In the terminal navigate to the repository directory
 ```
-cd AI-Blockchain-Electronic-Health-Records-Management-System
+cd AI-Blockchain-Electronic-Health-Records-Management
 ```
 4. Open VS Code in the same directory
 ```
